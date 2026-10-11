@@ -81,7 +81,8 @@ docs/         METHOD, DATASET_CARD, DATA
 
 ## Licence and attribution
 
-Licences are not decided yet (see [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md)); `LICENSE` and
-`LICENSE-DATA` are placeholders. Any use must credit the sources in [docs/DATA.md](docs/DATA.md):
-Beeldmateriaal Nederland / PDOK, RIVM, OpenStreetMap contributors, Global Wind Atlas (DTU), CBS and
-Kadaster.
+Code and classifier weights: MIT ([LICENSE](LICENSE)). Data in `release/` and `labels/`: Open Database
+License 1.0 ([LICENSE-DATA](LICENSE-DATA)), because part of the positions derive from OpenStreetMap.
+Maps, charts and statistics made from the data only need attribution; a redistributed modified or
+extended database must stay ODbL. Credit the sources in [docs/DATA.md](docs/DATA.md): Beeldmateriaal
+Nederland / PDOK, RIVM, OpenStreetMap contributors, Global Wind Atlas (DTU), CBS and Kadaster.

@@ -10,6 +10,5 @@
 | Bestuurlijke gebieden, landgebied | country boundary | Kadaster via PDOK | see PDOK entry |
 | DINOv2-base (`facebook/dinov2-base`) | frozen image encoder | Meta | Apache-2.0 |
 
-ODbL note: positions taken from OpenStreetMap make the release a derived database of OSM. If OSM
-positions are kept, the release may need to be published under ODbL (share-alike), or the affected
-rows must use positions read from the imagery instead. See RELEASE_CHECKLIST.md.
+The release is published under ODbL 1.0 because positions taken from OpenStreetMap make it a derived
+database of OSM.

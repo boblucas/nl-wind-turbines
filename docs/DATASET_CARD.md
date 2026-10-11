@@ -36,4 +36,6 @@ of CBS; per-turbine energy ±25 %; large-turbine build years exact in 30 of 31 b
 - Three rows (`check_not_a_turbine`) are unresolved: a tall tower without a visible rotor, a
   turbine that may have been removed, and roundabout art.
 - Small farm turbines sit on private farmyards. Positions are public in the photos and in OSM, but
-  combined with addresses they describe a household's installation (see RELEASE_CHECKLIST.md).
+  combined with addresses they describe a household's installation; they are published per point.
+
+Licence: ODbL 1.0 (see LICENSE-DATA).

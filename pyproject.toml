@@ -4,7 +4,8 @@ version = "0.1.0"
 description = "Every wind turbine on Dutch land: location, size, expected yield and build year, from public aerial imagery and registers"
 readme = "README.md"
 requires-python = ">=3.12"
-license = { file = "LICENSE" }
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-DATA"]
 # Versions that produced the 2026 edition (Python 3.13, CUDA 13.0).
 dependencies = [
     "numpy==2.5.2",
