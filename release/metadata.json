@@ -1,0 +1,11 @@
+{
+ "wind_scale": 0.832,
+ "losses": 0.88,
+ "inland_parks_mw": 664.2,
+ "cbs_normalised_twh": 17.408,
+ "turbines": 3446,
+ "capacity_mw": 6273.0,
+ "annual_twh": 15.22,
+ "cbs_year": 2025,
+ "cbs_capacity_mw": 7035.0
+}

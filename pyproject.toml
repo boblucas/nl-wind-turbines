@@ -1,0 +1,42 @@
+[project]
+name = "nlwind"
+version = "0.1.0"
+description = "Every wind turbine on Dutch land: location, size, expected yield and build year, from public aerial imagery and registers"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+# Versions that produced the 2026 edition (Python 3.13, CUDA 13.0).
+dependencies = [
+    "numpy==2.5.2",
+    "pandas==3.0.5",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.0",
+    "joblib",
+    "pillow==12.3.0",
+    "pyproj==3.7.2",
+    "shapely>=2.1",
+    "rasterio==1.5.1",
+    "requests==2.34.2",
+]
+
+[project.optional-dependencies]
+# Verifier and image features. Install torch from the CUDA index that matches your driver.
+gpu = ["torch==2.14.0", "transformers==5.16.1"]
+dev = ["pytest>=8"]
+all = ["nlwind[gpu,dev]"]
+
+[project.scripts]
+nlwind = "nlwind.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"nlwind" = ["model/*.joblib"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
