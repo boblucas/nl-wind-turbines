@@ -1,3 +1,9 @@
+All wind turbines in the Netherlands as observered on aerial photography (PDOK, 2021..2026). Including year of installation and capacity estimation.
+
+This whole repo is AI slop, but the basic idea is pretty solid and I verified all the work by hand. It's better than 99% F1 (eg: less than 1% of all wind turbines are missing, and less than 1% of all detected wind turbines are incorrect) based on verifying random samples myself. I believe it to be significantly better than the datasets available currently (RIVMs database notably). Especially if you are also interested in small turbines.
+
+Rest of this README is AI.
+
 # nl-wind-turbines: every wind turbine on Dutch land
 
 `nlwind` builds an inventory of the wind turbines standing on Dutch land (including inland water
@@ -31,9 +37,10 @@ still stand in the photo count. Full rules: [docs/METHOD.md](docs/METHOD.md#scop
 ## Accuracy
 
 - **Precision ≈ 99 %.** Every candidate point was checked visually against the 2026, 2025 and 2024
-  photos; 268 ambiguous or randomly drawn cases went to a human reviewer. All 40 random confident
-  verdicts agreed with the reviewer (0/40 errors; with this sample the error rate is below ~7 %
-  at 95 % confidence, the 99 % figure is an estimate, not a bound).
+  photos. A human reviewer then checked 192 of the 268 ambiguous or randomly drawn cases in the
+  review queue, plus 45 newly found turbines. All 40 random confident verdicts agreed with the
+  reviewer (0/40 errors; with this sample the error rate is below ~7 % at 95 % confidence, the 99 %
+  figure is an estimate, not a bound).
 - **Recall ≈ 99 % (98-99.5 %).** 51 turbines missing from every register were found by scanning the
   imagery. Scaling by how often the scan catches known turbines (89 % of large, 39 % of small) leaves
   an estimated ~38 turbines still missing (plausible range 20-70), almost all small farm turbines.

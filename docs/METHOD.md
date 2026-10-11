@@ -29,10 +29,10 @@ Candidate points came from:
 
 Every candidate was checked against crops of the 2026, 2025 and 2024 photos side by side (different
 sun angles make a small turbine's pole and rotor shadow readable in at least one year), with known
-turbines marked. A first verdict on all ~3,800 points came from an AI assistant (Claude); then 268
-cases went to a human reviewer, ordered so the most informative came first: all cases the assistant
-was unsure about, all medium-confidence cases, and 40 random confident cases to measure the
-assistant's error rate. The human verdict overrides the assistant's. The `basis` column says which
+turbines marked. A first verdict on all ~3,800 points came from an AI assistant (Claude); then a
+review queue of 268 cases was ordered so the most informative came first: all cases the assistant
+was unsure about, 40 random confident cases to measure the assistant's error rate, then the
+medium-confidence cases. A human reviewer checked the first 192, plus 45 newly found turbines. The human verdict overrides the assistant's. The `basis` column says which
 one decided.
 
 What the review found in the older register-based list: windmills, telecom masts, power pylons and
